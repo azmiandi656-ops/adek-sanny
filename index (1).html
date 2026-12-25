@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4ede5">
+<title>Untuk Sanny ♡</title>
+<style>
+:root{
+ --bg:#f2ebe3;--paper:#fffaf4;--ink:#51463f;--muted:#8c7b70;
+ --rose:#c58f91;--rose2:#e7c3bd;--sage:#9ca58e;--line:#eadfd4;--gold:#b99a78;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;background:
+ radial-gradient(ellipse at 15% 10%,#fff9f0 0,transparent 35%),
+ radial-gradient(ellipse at 90% 80%,#e8ddd1 0,transparent 32%),var(--bg);
+ color:var(--ink);font-family:Georgia,"Times New Roman",serif}
+button{font:inherit}
+.shell{width:min(760px,calc(100% - 28px));margin:0 auto;padding:24px 0 36px}
+.nav{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font:10px/1.4 Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase}
+.nav span:last-child{letter-spacing:.12em}
+.hero{min-height:calc(100svh - 90px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:28px 10px 42px}
+.kicker{font:10px Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+.bouquet-wrap{width:min(340px,82vw);margin:20px auto 5px;filter:drop-shadow(0 18px 18px #75604b1b);animation:float 5s ease-in-out infinite}
+.bouquet{width:100%;height:auto;overflow:visible}
+h1{font-size:clamp(49px,11vw,82px);line-height:.92;font-weight:400;letter-spacing:-.065em;margin:8px 0 14px}
+h1 em{font-weight:400;color:#a77e76}
+.subtitle{font-size:15px;line-height:1.8;color:var(--muted);max-width:370px;margin:0 auto 24px}
+.btn{border:1px solid #b99c87;background:#8f7163;color:#fffaf4;padding:14px 24px;border-radius:3px;letter-spacing:.1em;text-transform:uppercase;font:10px Arial,sans-serif;cursor:pointer;transition:.25s;box-shadow:0 7px 18px #80624a20}
+.btn:hover{transform:translateY(-2px);background:#795f53}
+.btn.secondary{background:transparent;color:#81695b;box-shadow:none}
+.btn.secondary:hover{background:#f2e7dc}
+.music{position:fixed;right:16px;bottom:16px;z-index:5;border:1px solid #dfd0c2;background:#fffaf0eF;color:#79665a;border-radius:30px;padding:10px 14px;font:10px Arial,sans-serif;letter-spacing:.06em;box-shadow:0 5px 18px #66513c18;cursor:pointer}
+.music b{font-size:13px;margin-right:6px}
+main{display:none;padding:12px 0 40px}
+main.show{display:block;animation:appear .8s ease}
+.paper{position:relative;background:var(--paper);border:1px solid var(--line);padding:clamp(25px,7vw,62px);box-shadow:0 18px 55px #69533c13;min-height:520px;overflow:hidden}
+.paper:before,.paper:after{content:"";position:absolute;pointer-events:none;border:1px solid #eee3d9;border-radius:50%;width:180px;height:180px;opacity:.7}
+.paper:before{right:-120px;top:-110px}.paper:after{left:-140px;bottom:-130px}
+.page-tag{font:10px Arial,sans-serif;letter-spacing:.2em;color:#a78b77;text-transform:uppercase}
+.page-title{font-size:clamp(31px,7vw,47px);font-weight:400;line-height:1.08;letter-spacing:-.04em;margin:20px 0 24px}
+.page-title em{color:#a77e76;font-weight:400}
+.copy{font-size:clamp(16px,2.5vw,18px);line-height:1.95;color:#5e534b;position:relative;z-index:1}
+.copy p{margin:0 0 17px}
+.highlight{margin:25px 0;padding:19px 20px;background:#f7f0e9;border-left:2px solid #c49b8b;color:#79665a;font-size:17px;line-height:1.8;font-style:italic}
+.page-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:34px;position:relative;z-index:1}
+.counter{font:10px Arial,sans-serif;color:#a18e80;letter-spacing:.14em}
+.actions{display:flex;gap:9px;align-items:center}
+.actions .btn{padding:12px 17px}
+.last-note{display:none;margin-top:22px;padding:22px;background:#f7f0e9;border:1px dashed #d9c5b6;font-size:16px;line-height:1.85;color:#68594f}
+.last-note.show{display:block;animation:appear .7s ease}
+.footer{text-align:center;color:#9a897d;font:10px Arial,sans-serif;letter-spacing:.1em;margin:24px 0 0}
+.fade{animation:appear .5s ease}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media(max-width:480px){.shell{padding-top:18px}.hero{min-height:calc(100svh - 65px)}.paper{min-height:570px}.music{right:10px;bottom:10px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="shell">
+ <div class="nav"><span>♡ a little letter</span><span>made for Sanny</span></div>
+
+ <section class="hero" id="hero">
+  <div class="kicker">a little something, just for you</div>
+  <div class="bouquet-wrap" aria-label="Ilustrasi buket bunga pastel">
+   <svg class="bouquet" viewBox="0 0 360 390" role="img" aria-label="Buket bunga pastel">
+    <defs>
+     <linearGradient id="wrap" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f3e3d5"/><stop offset="1" stop-color="#d9c4b2"/></linearGradient>
+     <linearGradient id="petal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8d9d2"/><stop offset="1" stop-color="#d99fa1"/></linearGradient>
+     <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b7c0a8"/><stop offset="1" stop-color="#7e927c"/></linearGradient>
+    </defs>
+    <!-- stems and leaves -->
+    <g fill="none" stroke="#84927b" stroke-width="3" stroke-linecap="round">
+     <path d="M178 208 Q140 270 165 330"/><path d="M180 205 Q210 265 194 330"/><path d="M174 207 Q110 255 125 318"/><path d="M185 205 Q245 250 235 316"/><path d="M180 210 Q180 270 180 335"/>
+    </g>
+    <g fill="url(#leaf)">
+     <ellipse cx="137" cy="273" rx="13" ry="28" transform="rotate(-48 137 273)"/>
+     <ellipse cx="216" cy="273" rx="13" ry="29" transform="rotate(48 216 273)"/>
+     <ellipse cx="155" cy="300" rx="10" ry="23" transform="rotate(-48 155 300)"/>
+     <ellipse cx="205" cy="305" rx="10" ry="23" transform="rotate(48 205 305)"/>
+     <ellipse cx="111" cy="289" rx="9" ry="22" transform="rotate(-60 111 289)"/>
+     <ellipse cx="245" cy="285" rx="9" ry="22" transform="rotate(60 245 285)"/>
+    </g>
+    <!-- flowers -->
+    <g transform="translate(110 105)">
+     <g fill="#e7b4b3"><ellipse cy="-16" rx="11" ry="19"/><ellipse cy="-16" rx="11" ry="19" transform="rotate(72)"/><ellipse cy="-16" rx="11" ry="19" transform="rotate(144)"/><ellipse cy="-16" rx="11" ry="19" transform="rotate(216)"/><ellipse cy="-16" rx="11" ry="19" transform="rotate(288)"/></g><circle r="7" fill="#d6ad76"/>
+    </g>
+    <g transform="translate(178 76)">
+     <g fill="#f3d8c9"><ellipse cy="-17" rx="12" ry="21"/><ellipse cy="-17" rx="12" ry="21" transform="rotate(60)"/><ellipse cy="-17" rx="12" ry="21" transform="rotate(120)"/><ellipse cy="-17" rx="12" ry="21" transform="rotate(180)"/><ellipse cy="-17" rx="12" ry="21" transform="rotate(240)"/><ellipse cy="-17" rx="12" ry="21" transform="rotate(300)"/></g><circle r="7" fill="#c79a70"/>
+    </g>
+    <g transform="translate(244 115)">
+     <g fill="#d9c8d8"><ellipse cy="-15" rx="10" ry="18"/><ellipse cy="-15" rx="10" ry="18" transform="rotate(72)"/><ellipse cy="-15" rx="10" ry="18" transform="rotate(144)"/><ellipse cy="-15" rx="10" ry="18" transform="rotate(216)"/><ellipse cy="-15" rx="10" ry="18" transform="rotate(288)"/></g><circle r="6" fill="#d2b17d"/>
+    </g>
+    <g transform="translate(145 157)">
+     <g fill="#f0c5b9"><ellipse cy="-13" rx="9" ry="16"/><ellipse cy="-13" rx="9" ry="16" transform="rotate(72)"/><ellipse cy="-13" rx="9" ry="16" transform="rotate(144)"/><ellipse cy="-13" rx="9" ry="16" transform="rotate(216)"/><ellipse cy="-13" rx="9" ry="16" transform="rotate(288)"/></g><circle r="5" fill="#c89c71"/>
+    </g>
+    <g transform="translate(215 160)">
+     <g fill="#f7e5d7"><ellipse cy="-13" rx="9" ry="16"/><ellipse cy="-13" rx="9" ry="16" transform="rotate(72)"/><ellipse cy="-13" rx="9" ry="16" transform="rotate(144)"/><ellipse cy="-13" rx="9" ry="16" transform="rotate(216)"/><ellipse cy="-13" rx="9" ry="16" transform="rotate(288)"/></g><circle r="5" fill="#c89c71"/>
+    </g>
+    <!-- tiny baby's breath -->
+    <g fill="#fffaf0" stroke="#e7d9ca" stroke-width="1">
+     <circle cx="87" cy="143" r="5"/><circle cx="98" cy="128" r="4"/><circle cx="270" cy="147" r="5"/><circle cx="259" cy="133" r="4"/><circle cx="169" cy="35" r="4"/><circle cx="194" cy="40" r="4"/>
+    </g>
+    <!-- wrapping -->
+    <path d="M82 190 Q180 222 278 190 L230 348 Q180 370 130 348Z" fill="url(#wrap)" stroke="#d6c1b0" stroke-width="1.5"/>
+    <path d="M82 190 Q180 248 278 190 Q235 265 180 278 Q125 265 82 190Z" fill="#f8eee5" stroke="#dfcbbb"/>
+    <path d="M180 272 Q155 292 143 315 Q174 305 180 330 Q188 305 218 315 Q204 292 180 272Z" fill="#c38e88"/>
+    <path d="M180 286 Q166 278 158 288 Q171 300 180 294 Q190 300 202 288 Q193 278 180 286Z" fill="#d7a6a0"/>
+    <path d="M180 294 Q180 311 180 323" stroke="#a97872" stroke-width="2" fill="none"/>
+   </svg>
+  </div>
+  <h1>For <em>Sanny.</em></h1>
+  <p class="subtitle">Buket kecil, beberapa halaman surat, dan banyak hal yang ingin abang sampaikan. 🌷</p>
+  <button class="btn" id="openLetter">Open your letter&nbsp; ♡</button>
+ </section>
+
+ <main id="letter">
+  <article class="paper">
+   <div class="page-tag" id="tag">PAGE 01 · I'M SORRY</div>
+   <h2 class="page-title" id="heading">Sanny, <em>adik abang.</em></h2>
+   <div class="copy" id="copy"></div>
+   <div class="page-bottom">
+    <span class="counter" id="counter">01 / 04</span>
+    <div class="actions">
+     <button class="btn secondary" id="prev" style="display:none">← Back</button>
+     <button class="btn" id="next">Next page →</button>
+    </div>
+   </div>
+   <div class="last-note" id="lastNote">
+    <div style="font:10px Arial,sans-serif;letter-spacing:.18em;color:#a18771;margin-bottom:10px">P.S. FOR SANNY ♡</div>
+    Sanny, jangan lupa bahagia, ya. Jangan terlalu keras sama diri sendiri. Kalau mau cerita, abang siap mendengarkan. Kalau ceritanya panjang, abang siap... asal jangan disuruh bikin rangkuman 3 halaman. WKWKWK 😭🤍<br><br>
+    Abang sayang dan peduli sama Sanny. Terima kasih sudah jadi adik abang. 🌷
+   </div>
+  </article>
+  <div class="footer">MADE WITH LOVE, FROM YOUR BROTHER · ♡</div>
+ </main>
+</div>
+<button class="music" id="musicBtn" aria-label="Putar musik"><b>♫</b><span id="musicText">Play soft piano</span></button>
+<script>
+const pages=[
+ {tag:"PAGE 01 · I'M SORRY 🥺",title:'Sanny, <em>adik abang.</em>',body:[
+ 'Sannyyy, sebelumnya abang mau bilang sesuatu nih...',
+ 'Abang minta maaf, ya. Maaf kalau selama ini abang belum bisa jadi abang yang baik buat Sanny. Abang masih banyak nggak tahunya tentang Sanny. Kadang abang nggak ngerti apa yang Sanny rasain, apa yang Sanny pikirin, atau hal-hal kecil yang sebenarnya penting buat Sanny.',
+ 'Abang sadar, peduli aja nggak cukup kalau abang nggak berusaha memahami. Abang nggak mau menjadikan ketidaktahuan abang sebagai alasan. Abang mau belajar, sungguh.',
+ 'Dan yaa... ternyata jadi abang itu nggak semudah yang abang kira. Wkwk, ternyata abang masih perlu banyak belajar. 😭'
+ ]},
+ {tag:"PAGE 02 · I WANT TO KNOW YOU 🌷",title:'Abang mau <em>lebih mengenalmu.</em>',body:[
+ 'Abang mau tahu lebih banyak tentang Sanny. Tentang hal-hal yang bikin Sanny bahagia, yang bikin Sanny kesal, cerita random yang pengin Sanny bagi, sampai hal-hal yang mungkin selama ini Sanny simpan sendiri.',
+ 'Abang nggak mau cuma jadi abang yang tahu Sanny sebagai adiknya. Abang mau benar-benar mengenal Sanny sebagai diri Sanny sendiri.',
+ 'Jadi, kalau ada cerita, sekecil atau seaneh apa pun, cerita aja, ya. Abang akan berusaha mendengarkan. Walaupun kadang respons abang mungkin receh dan garing. WKWKWK. 🤣'
+ ]},
+ {tag:"PAGE 03 · YOUR SAFE PLACE 🫂",title:'Kalau capek, <em>sini cerita.</em>',body:[
+ 'Sanny, abang nggak mau kamu merasa harus menghadapi semuanya sendirian. Kalau suatu hari kamu lagi capek, kamu boleh cerita. Kalau lagi sedih, nggak perlu pura-pura ceria. Kalau lagi bingung, kita pikirkan pelan-pelan.',
+ 'Abang mungkin nggak selalu punya jawaban. Kadang abang juga bingung harus ngomong apa, atau takut malah salah kasih saran. Tapi abang mau belajar jadi seseorang yang bisa Sanny percaya.',
+ 'Kamu nggak harus selalu kuat di depan abang, ya. Kamu boleh jadi diri sendiri. Abang ingin jadi tempat Sanny bersandar, bukan tempat yang membuat Sanny takut untuk bercerita. 🤍'
+ ]},
+ {tag:"PAGE 04 · A PROMISE FROM YOUR BROTHER ♡",title:'Abang masih <em>belajar.</em>',body:[
+ 'Abang nggak bisa janji bakal jadi abang yang sempurna. Karena jujur aja, abang sendiri masih sering bingung sama banyak hal. Tapi abang mau berusaha memahami Sanny, lebih peka, lebih banyak mendengarkan, dan memperbaiki sikap abang.',
+ 'Terus semangat, ya, Sanny. Jangan terlalu keras sama diri sendiri. Kamu nggak harus selalu berhasil dalam segala hal. Pelan-pelan aja. Kalau hari ini belum sesuai harapan, besok masih ada kesempatan buat mencoba lagi.',
+ 'Terima kasih sudah menjadi adik abang. Maaf kalau abang belum selalu bisa menjadi abang yang Sanny butuhkan. Tapi abang ingin terus belajar, supaya Sanny nggak merasa sendirian dan selalu tahu bahwa ada abang yang peduli sama kamu.'
+ ]}
+];
+let current=0;
+const tag=document.getElementById('tag'),heading=document.getElementById('heading'),copy=document.getElementById('copy'),counter=document.getElementById('counter'),prev=document.getElementById('prev'),next=document.getElementById('next'),lastNote=document.getElementById('lastNote');
+function render(){
+ const p=pages[current];tag.textContent=p.tag;heading.innerHTML=p.title;
+ copy.innerHTML=p.body.map(x=>'<p>'+x+'</p>').join('');
+ counter.textContent=String(current+1).padStart(2,'0')+' / 04';
+ prev.style.display=current===0?'none':'inline-block';
+ next.textContent=current===3?'Read one last note ♡':'Next page →';
+ lastNote.classList.remove('show');
+ document.querySelector('.paper').classList.remove('fade');void document.querySelector('.paper').offsetWidth;document.querySelector('.paper').classList.add('fade');
+}
+document.getElementById('openLetter').addEventListener('click',()=>{
+ document.getElementById('hero').style.display='none';document.getElementById('letter').classList.add('show');window.scrollTo({top:0,behavior:'smooth'});render();
+});
+prev.addEventListener('click',()=>{if(current>0){current--;render();}});
+next.addEventListener('click',()=>{
+ if(current<3){current++;render();window.scrollTo({top:0,behavior:'smooth'});}
+ else{lastNote.classList.toggle('show');next.textContent=lastNote.classList.contains('show')?'Close little note':'Read one last note ♡';}
+});
+
+// Original, gentle synthesized piano-like notes. Starts only after a tap.
+let audioCtx=null,playing=false,timer=null,step=0;
+const melody=[523.25,659.25,783.99,659.25,587.33,698.46,880,698.46,523.25,659.25,783.99,987.77,880,783.99,659.25,587.33];
+function note(freq,when,duration){
+ const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();
+ osc.type='sine';osc.frequency.setValueAtTime(freq,when);
+ gain.gain.setValueAtTime(0.0001,when);gain.gain.exponentialRampToValueAtTime(.055,when+.025);gain.gain.exponentialRampToValueAtTime(.0001,when+duration);
+ osc.connect(gain);gain.connect(audioCtx.destination);osc.start(when);osc.stop(when+duration+.03);
+}
+function tick(){
+ if(!playing)return;
+ const now=audioCtx.currentTime;
+ note(melody[step%melody.length],now,.9);
+ if(step%4===0)note(melody[step%melody.length]/2,now,.95);
+ step++;timer=setTimeout(tick,650);
+}
+const musicBtn=document.getElementById('musicBtn'),musicText=document.getElementById('musicText');
+musicBtn.addEventListener('click',async()=>{
+ if(!audioCtx)audioCtx=new (window.AudioContext||window.webkitAudioContext)();
+ if(audioCtx.state==='suspended')await audioCtx.resume();
+ playing=!playing;
+ if(playing){tick();musicText.textContent='Pause piano';}
+ else{clearTimeout(timer);musicText.textContent='Play soft piano';}
+});
+</script>
+</body>
+</html>
